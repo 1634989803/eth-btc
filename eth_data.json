@@ -803,17 +803,17 @@
     },
     {
       "date": "2026-12-05",
-      "price": 1276.95,
-      "indicator": 0.3398,
-      "zone_name": "梭哈区",
-      "zone_icon": "💜",
-      "zone_action": "5倍定投, 重仓买入",
-      "zone_color": "#9b59b6"
+      "price": 1341.55,
+      "indicator": 0.3748,
+      "zone_name": "重仓区",
+      "zone_icon": "💚",
+      "zone_action": "3倍定投, 大幅加仓",
+      "zone_color": "#27ae60"
     }
   ],
   "config": {
     "coin": "ETH",
-    "last_update": "2026-12-05 13:01",
+    "last_update": "2026-12-05 21:45",
     "thresh_allin": 0.35,
     "thresh_heavy": 0.45,
     "thresh_dca": 0.65,
@@ -821,17 +821,17 @@
   },
   "latest": {
     "date": "2026-12-05",
-    "price": 1276.95,
-    "indicator": 0.3398,
-    "zone_name": "梭哈区",
-    "zone_icon": "💜",
-    "zone_action": "5倍定投, 重仓买入",
-    "zone_color": "#9b59b6"
+    "price": 1341.55,
+    "indicator": 0.3748,
+    "zone_name": "重仓区",
+    "zone_icon": "💚",
+    "zone_action": "3倍定投, 大幅加仓",
+    "zone_color": "#27ae60"
   },
   "zone": {
-    "name": "梭哈区",
-    "icon": "💜",
-    "action": "5倍定投, 重仓买入",
-    "color": "#9b59b6"
+    "name": "重仓区",
+    "icon": "💚",
+    "action": "3倍定投, 大幅加仓",
+    "color": "#27ae60"
   }
 }
