@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-09-08",
-      "price": 78422.5,
-      "indicator": 1.3608,
-      "zone_name": "持有区",
-      "zone_icon": "🟡",
-      "zone_action": "暂停买入",
-      "zone_color": "#f39c12"
-    },
-    {
       "date": "2026-09-09",
       "price": 77978.1,
       "indicator": 1.3409,
@@ -809,20 +800,29 @@
       "zone_icon": "🟣",
       "zone_action": "可以抄底",
       "zone_color": "#9b59b6"
+    },
+    {
+      "date": "2026-12-07",
+      "price": 47300.4,
+      "indicator": 0.4485,
+      "zone_name": "抄底区",
+      "zone_icon": "🟣",
+      "zone_action": "可以抄底",
+      "zone_color": "#9b59b6"
     }
   ],
   "config": {
     "coin": "BTC",
-    "last_update": "2026-12-06 21:11",
+    "last_update": "2026-12-07 03:04",
     "thresh_allin": 0.35,
     "thresh_heavy": 0.45,
     "thresh_dca": 0.65,
     "thresh_sell": 1.6
   },
   "latest": {
-    "date": "2026-12-06",
-    "price": 46597.7,
-    "indicator": 0.4314,
+    "date": "2026-12-07",
+    "price": 47300.4,
+    "indicator": 0.4485,
     "zone_name": "抄底区",
     "zone_icon": "🟣",
     "zone_action": "可以抄底",
