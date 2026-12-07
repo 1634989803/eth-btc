@@ -803,8 +803,8 @@
     },
     {
       "date": "2026-12-07",
-      "price": 47300.4,
-      "indicator": 0.4485,
+      "price": 46466.9,
+      "indicator": 0.433,
       "zone_name": "抄底区",
       "zone_icon": "🟣",
       "zone_action": "可以抄底",
@@ -813,7 +813,7 @@
   ],
   "config": {
     "coin": "BTC",
-    "last_update": "2026-12-07 03:04",
+    "last_update": "2026-12-07 14:49",
     "thresh_allin": 0.35,
     "thresh_heavy": 0.45,
     "thresh_dca": 0.65,
@@ -821,8 +821,8 @@
   },
   "latest": {
     "date": "2026-12-07",
-    "price": 47300.4,
-    "indicator": 0.4485,
+    "price": 46466.9,
+    "indicator": 0.433,
     "zone_name": "抄底区",
     "zone_icon": "🟣",
     "zone_action": "可以抄底",
