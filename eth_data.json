@@ -803,8 +803,8 @@
     },
     {
       "date": "2026-12-08",
-      "price": 1438.79,
-      "indicator": 0.437,
+      "price": 1414.33,
+      "indicator": 0.4223,
       "zone_name": "重仓区",
       "zone_icon": "💚",
       "zone_action": "3倍定投, 大幅加仓",
@@ -813,7 +813,7 @@
   ],
   "config": {
     "coin": "ETH",
-    "last_update": "2026-12-08 04:03",
+    "last_update": "2026-12-08 16:19",
     "thresh_allin": 0.35,
     "thresh_heavy": 0.45,
     "thresh_dca": 0.65,
@@ -821,8 +821,8 @@
   },
   "latest": {
     "date": "2026-12-08",
-    "price": 1438.79,
-    "indicator": 0.437,
+    "price": 1414.33,
+    "indicator": 0.4223,
     "zone_name": "重仓区",
     "zone_icon": "💚",
     "zone_action": "3倍定投, 大幅加仓",
