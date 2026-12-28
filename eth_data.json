@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-09-29",
-      "price": 2692.35,
-      "indicator": 1.6481,
-      "zone_name": "止盈区",
-      "zone_icon": "🔴",
-      "zone_action": "分批卖出",
-      "zone_color": "#e74c3c"
-    },
-    {
       "date": "2026-09-30",
       "price": 2690.31,
       "indicator": 1.6378,
@@ -809,20 +800,29 @@
       "zone_icon": "💛",
       "zone_action": "1倍定投, 正常节奏",
       "zone_color": "#f39c12"
+    },
+    {
+      "date": "2026-12-28",
+      "price": 1573.75,
+      "indicator": 0.5802,
+      "zone_name": "定投区",
+      "zone_icon": "💛",
+      "zone_action": "1倍定投, 正常节奏",
+      "zone_color": "#f39c12"
     }
   ],
   "config": {
     "coin": "ETH",
-    "last_update": "2026-12-27 20:27",
+    "last_update": "2026-12-28 00:43",
     "thresh_allin": 0.35,
     "thresh_heavy": 0.45,
     "thresh_dca": 0.65,
     "thresh_sell": 1.6
   },
   "latest": {
-    "date": "2026-12-27",
-    "price": 1607.07,
-    "indicator": 0.6016,
+    "date": "2026-12-28",
+    "price": 1573.75,
+    "indicator": 0.5802,
     "zone_name": "定投区",
     "zone_icon": "💛",
     "zone_action": "1倍定投, 正常节奏",
