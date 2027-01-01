@@ -803,8 +803,8 @@
     },
     {
       "date": "2027-01-01",
-      "price": 49454.5,
-      "indicator": 0.5894,
+      "price": 49206.9,
+      "indicator": 0.5836,
       "zone_name": "定投区",
       "zone_icon": "🟢",
       "zone_action": "正常定投",
@@ -813,7 +813,7 @@
   ],
   "config": {
     "coin": "BTC",
-    "last_update": "2027-01-01 07:56",
+    "last_update": "2027-01-01 16:28",
     "thresh_allin": 0.35,
     "thresh_heavy": 0.45,
     "thresh_dca": 0.65,
@@ -821,8 +821,8 @@
   },
   "latest": {
     "date": "2027-01-01",
-    "price": 49454.5,
-    "indicator": 0.5894,
+    "price": 49206.9,
+    "indicator": 0.5836,
     "zone_name": "定投区",
     "zone_icon": "🟢",
     "zone_action": "正常定投",
