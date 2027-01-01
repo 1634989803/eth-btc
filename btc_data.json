@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-10-03",
-      "price": 84782.4,
-      "indicator": 1.4207,
-      "zone_name": "持有区",
-      "zone_icon": "🟡",
-      "zone_action": "暂停买入",
-      "zone_color": "#f39c12"
-    },
-    {
       "date": "2026-10-04",
       "price": 86341.2,
       "indicator": 1.4645,
@@ -809,20 +800,29 @@
       "zone_icon": "🟢",
       "zone_action": "正常定投",
       "zone_color": "#27ae60"
+    },
+    {
+      "date": "2027-01-01",
+      "price": 49405.2,
+      "indicator": 0.5883,
+      "zone_name": "定投区",
+      "zone_icon": "🟢",
+      "zone_action": "正常定投",
+      "zone_color": "#27ae60"
     }
   ],
   "config": {
     "coin": "BTC",
-    "last_update": "2026-12-31 18:29",
+    "last_update": "2027-01-01 00:04",
     "thresh_allin": 0.35,
     "thresh_heavy": 0.45,
     "thresh_dca": 0.65,
     "thresh_sell": 1.6
   },
   "latest": {
-    "date": "2026-12-31",
-    "price": 49117.9,
-    "indicator": 0.5783,
+    "date": "2027-01-01",
+    "price": 49405.2,
+    "indicator": 0.5883,
     "zone_name": "定投区",
     "zone_icon": "🟢",
     "zone_action": "正常定投",
